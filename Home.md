@@ -5,3 +5,4 @@ Tütün Nasıl Saklanır? İnternet sitemizden veya telefon yolu ile 1 kğ ve ü
  Açık tütün kullanmaya başlayan bir çok tütün tiryakisinin alıştığı bir gerçek var. 
 Tütün alındığında yeni kıyılmış olan tütün nemlidir. Tütün nemi nasıl alınır adlı yazımızı okuyarak bu işlemin nasıl yapıldığını görebilirsiniz. 
 Tütün nemi alındıktan sonra ise yapmanız gereken işlem tütün nasıl muhafaza edilir?
+kaynak http://adiyamantutunuevi.com/Celikhantutunu/tutun-nasil-saklanir/103
